@@ -49,3 +49,25 @@ The live web renderer requests the high-performance GPU and caches each finished
 On Windows with Chrome using ANGLE/Vulkan, a fresh scene with a warm driver shader cache took 5.15 s through the first completed frame, compared with 12.33 s at commit `a1d1c3a`. With the scene prepared and final-frame reuse disabled, the three presets took 3.50–3.71 s each, compared with 8.07–8.57 s. In-memory cache hits took 2.2–4.9 ms. Cold driver compilation can take longer.
 
 All three optimized browser frames matched the original browser RGB pixels exactly on this configuration. The native OpenGL exports also matched an original-pass-sequence reference rendered through the same OpenGL driver.
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026embergrovevalley,
+  author       = {Gökay Aydoğan},
+  title        = {{Ember Grove}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/ember-grove-valley}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/ember-grove-valley}
+}
+```
+
+</details>
